@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SkillMatch Web - Análise de Compatibilidade de Vagas</title>
+  <meta name="description" content="Plataforma de análise automatizada de compatibilidade entre perfis de desenvolvedores e vagas front-end.">
+  <link rel="stylesheet" href="./assets/styles/index.style.css">
+</head>
+<body>
+  <header>
+    <div class="header-container">
+      <img src="./assets/img/logo.svg" alt="Logotipo do SkillMatch Web" class="logo">
+      <h1>SkillMatch Web</h1>
+    </div>
+  </header>
+
+  <main>
+    <section class="card-section" aria-labelledby="titulo-perfil">
+      <h2 id="titulo-perfil">Seu Perfil Profissional</h2>
+      
+      <form id="form-perfil" novalidate>
+        <div class="campo">
+          <label for="nome">Nome Completo:</label>
+          <input type="text" id="nome" name="nome" required placeholder="Ex.: Letícia Aragão">
+          <span class="erro-campo" id="erro-nome" role="alert"></span>
+        </div>
+
+        <div class="campo">
+          <label for="area">Área de Atuação:</label>
+          <input type="text" id="area" name="area" required placeholder="Ex.: Front-End Júnior">
+          <span class="erro-campo" id="erro-area" role="alert"></span>
+        </div>
+
+        <div class="campo">
+          <label for="experiencia">Experiência (em meses):</label>
+          <input type="number" id="experiencia" name="experiencia" min="0" required placeholder="Ex.: 6">
+          <span class="erro-campo" id="erro-experiencia" role="alert"></span>
+        </div>
+
+        <div class="campo">
+          <label for="habilidades">Habilidades (separadas por vírgula):</label>
+          <input type="text" id="habilidades" name="habilidades" required placeholder="Ex.: HTML, CSS, JavaScript, Git">
+          <span class="erro-campo" id="erro-habilidades" role="alert"></span>
+        </div>
+
+        <button type="submit" id="btn-analisar">Analisar Vagas</button>
+      </form>
+    </section>
+
+    <div id="status-mensagem" class="status-container" aria-live="polite"></div>
+
+    <section id="secao-resultados" class="card-section oculto" aria-labelledby="titulo-resultados">
+      <h2 id="titulo-resultados">Resultados da Compatibilidade</h2>
+      <p id="contador-sessoes" class="destaque-contador"></p>
+
+      <div id="container-recomendacao" class="recomendacao-box"></div>
+      <div id="container-vagas" class="grid-vagas"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 SkillMatch Web - Projeto Avaliativo Front-End</p>
+  </footer>
+
+  <script type="module" src="./assets/scripts/main.js"></script>
+</body>
+</html>

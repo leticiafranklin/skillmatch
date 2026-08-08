@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "empresa": "Tech Solutions",
+    "cargo": "Desenvolvedor Front-End Jr",
+    "requisitos": ["HTML", "CSS", "JavaScript", "Git"],
+    "salario": 3500,
+    "modalidade": "Remoto",
+    "senioridade": "Júnior"
+  },
+  {
+    "id": 2,
+    "empresa": "Web Innovators",
+    "cargo": "Desenvolvedor Web Jr",
+    "requisitos": ["HTML", "CSS", "JavaScript", "Accessibility", "SEO"],
+    "salario": 3800,
+    "modalidade": "Híbrido",
+    "senioridade": "Júnior"
+  },
+  {
+    "id": 3,
+    "empresa": "Digital Code",
+    "cargo": "Front-End Developer",
+    "requisitos": ["JavaScript", "HTML", "CSS", "React", "Git"],
+    "salario": 4200,
+    "modalidade": "Remoto",
+    "senioridade": "Pleno"
+  },
+  {
+    "id": 4,
+    "empresa": "App Creators",
+    "cargo": "Estagiário Front-End",
+    "requisitos": ["HTML", "CSS", "Logic"],
+    "salario": 2000,
+    "modalidade": "Presencial",
+    "senioridade": "Estágio"
+  }
+]
